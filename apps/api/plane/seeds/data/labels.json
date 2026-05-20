@@ -1,16 +1,30 @@
 [
-  {
-    "id": 1,
-    "name": "admin",
-    "color": "#0693e3",
-    "sort_order": 85535,
-    "project_id": 1
-  },
-  {
-    "id": 2,
-    "name": "concepts",
-    "color": "#9900ef",
-    "sort_order": 95535,
-    "project_id": 1
-  }
+  { "id": 1,  "name": "OEM Alpha",    "color": "#0693e3", "sort_order": 10000, "project_id": 1 },
+  { "id": 2,  "name": "OEM Beta",     "color": "#8ED1FC", "sort_order": 20000, "project_id": 1 },
+  { "id": 3,  "name": "OEM Gamma",    "color": "#9900ef", "sort_order": 30000, "project_id": 1 },
+  { "id": 4,  "name": "OEM Delta",    "color": "#F78DA7", "sort_order": 40000, "project_id": 1 },
+  { "id": 5,  "name": "OEM Epsilon",  "color": "#FCB900", "sort_order": 50000, "project_id": 1 },
+  { "id": 6,  "name": "OEM Zeta",     "color": "#7BDCB5", "sort_order": 60000, "project_id": 1 },
+  { "id": 7,  "name": "OEM Eta",      "color": "#00D084", "sort_order": 70000, "project_id": 1 },
+  { "id": 8,  "name": "OEM Theta",    "color": "#EB144C", "sort_order": 80000, "project_id": 1 },
+  { "id": 9,  "name": "priority:high","color": "#EF4444", "sort_order": 90000, "project_id": 1 },
+  { "id": 10, "name": "priority:standard","color": "#A3A3A3","sort_order":100000,"project_id": 1 },
+
+  { "id": 11, "name": "risk:schedule",   "color": "#F97316", "sort_order": 10000, "project_id": 2 },
+  { "id": 12, "name": "risk:quality",    "color": "#DC2626", "sort_order": 20000, "project_id": 2 },
+  { "id": 13, "name": "risk:cost",       "color": "#A855F7", "sort_order": 30000, "project_id": 2 },
+
+  { "id": 14, "name": "heat-treatment",  "color": "#F59E0B", "sort_order": 10000, "project_id": 3 },
+  { "id": 15, "name": "machining",       "color": "#0EA5E9", "sort_order": 20000, "project_id": 3 },
+  { "id": 16, "name": "supplier-mgmt",   "color": "#8B5CF6", "sort_order": 30000, "project_id": 3 },
+  { "id": 17, "name": "cost-reduction",  "color": "#10B981", "sort_order": 40000, "project_id": 3 },
+  { "id": 18, "name": "quality",         "color": "#EF4444", "sort_order": 50000, "project_id": 3 },
+  { "id": 19, "name": "capacity",        "color": "#F97316", "sort_order": 60000, "project_id": 3 },
+  { "id": 20, "name": "equipment",       "color": "#6366F1", "sort_order": 70000, "project_id": 3 },
+  { "id": 21, "name": "automation",      "color": "#06B6D4", "sort_order": 80000, "project_id": 3 },
+
+  { "id": 22, "name": "type:story",      "color": "#3B82F6", "sort_order": 10000, "project_id": 4 },
+  { "id": 23, "name": "type:bug",        "color": "#DC2626", "sort_order": 20000, "project_id": 4 },
+  { "id": 24, "name": "type:task",       "color": "#10B981", "sort_order": 30000, "project_id": 4 },
+  { "id": 25, "name": "type:delivery",   "color": "#F59E0B", "sort_order": 40000, "project_id": 4 }
 ]

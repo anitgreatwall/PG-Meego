@@ -81,7 +81,7 @@ def create_project_and_member(workspace: Workspace, bot_user: User) -> Dict[int,
         A mapping of seed project IDs to actual project IDs
     """
     project_seeds = read_seed_file("projects.json")
-    project_identifier = "".join(ch for ch in workspace.name if ch.isalnum())[:5]
+    fallback_identifier = "".join(ch for ch in workspace.name if ch.isalnum())[:5]
 
     # Create members
     workspace_members = WorkspaceMember.objects.filter(workspace=workspace).values("member_id", "role")
@@ -94,15 +94,16 @@ def create_project_and_member(workspace: Workspace, bot_user: User) -> Dict[int,
 
     for project_seed in project_seeds:
         project_id = project_seed.pop("id")
-        # Remove the name from seed data since we want to use workspace name
-        project_seed.pop("name", None)
-        project_seed.pop("identifier", None)
+        # If the seed carries its own name/identifier, honor them (multi-project seeds).
+        # Otherwise fall back to deriving from the workspace name (single-project legacy seeds).
+        seed_name = project_seed.pop("name", None) or workspace.name
+        seed_identifier = project_seed.pop("identifier", None) or fallback_identifier
 
         project = Project(
             **project_seed,
             workspace=workspace,
-            name=workspace.name,  # Use workspace name
-            identifier=project_identifier,
+            name=seed_name,
+            identifier=seed_identifier,
             created_by_id=bot_user.id,
             # Enable all views in seed data
             cycle_view=True,

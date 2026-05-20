@@ -1,15 +1,60 @@
 [
   {
     "id": 1,
-    "name": "Plane Demo Project",
-    "identifier": "PDP",
-    "description": "Welcome to the Plane Demo Project! This project throws you into the driver’s seat of Plane, work management software. Through curated work items, you’ll uncover key features, pick up best practices, and see how Plane can streamline your team’s workflow. Whether you’re a startup hungry to scale or an enterprise sharpening efficiency, this demo is your launchpad to mastering Plane. Jump in and see what it can do!",
+    "name": "PRP Active Customer Projects",
+    "identifier": "PRPAC",
+    "description": "Active customer product line projects (PRP = Product Realization Plan). Each work item represents one customer project currently in execution — model derived from a Lark Meego project space used by the engineering org. Use this project to see how multi-customer, multi-program tracking looks in Plane.",
     "network": 2,
-    "cover_image": "https://images.unsplash.com/photo-1691230995681-480d86cbc135?auto=format&fit=crop&q=80&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&w=870&q=80",
+    "cover_image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=1200",
     "logo_props": {
       "emoji": {
-        "url": "https://cdn.jsdelivr.net/npm/emoji-datasource-apple/img/apple/64/1f447.png",
-        "value": "128071"
+        "url": "https://cdn.jsdelivr.net/npm/emoji-datasource-apple/img/apple/64/1f697.png",
+        "value": "128663"
+      },
+      "in_use": "emoji"
+    }
+  },
+  {
+    "id": 2,
+    "name": "PRP At-Risk Projects",
+    "identifier": "PRPAR",
+    "description": "Customer product line projects flagged as negative / at-risk. Smaller set surfacing programs that need exec attention. Mirrors the Meego State=Negative slice of the PRP space.",
+    "network": 2,
+    "cover_image": "https://images.unsplash.com/photo-1605793499607-e5a85d31cae8?auto=format&fit=crop&q=80&w=1200",
+    "logo_props": {
+      "emoji": {
+        "url": "https://cdn.jsdelivr.net/npm/emoji-datasource-apple/img/apple/64/26a0-fe0f.png",
+        "value": "9888-65039"
+      },
+      "in_use": "emoji"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Process Improvement Initiatives",
+    "identifier": "IMPRV",
+    "description": "Engineering process and cost-reduction tasks — modeled from Meego sub_task records under the PRP space. Covers heat treatment, machining, supplier qualification, equipment retrofit and quality validation work streams.",
+    "network": 2,
+    "cover_image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=1200",
+    "logo_props": {
+      "emoji": {
+        "url": "https://cdn.jsdelivr.net/npm/emoji-datasource-apple/img/apple/64/1f527.png",
+        "value": "128295"
+      },
+      "in_use": "emoji"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Engineering Process Templates",
+    "identifier": "ENGPR",
+    "description": "Standard story / bug / task / delivery workflow template — modeled from a Meego project that has the full workflow configured but no live work items. Use this to see how the canonical Meego state machine maps to Plane states.",
+    "network": 2,
+    "cover_image": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&q=80&w=1200",
+    "logo_props": {
+      "emoji": {
+        "url": "https://cdn.jsdelivr.net/npm/emoji-datasource-apple/img/apple/64/1f4cb.png",
+        "value": "128203"
       },
       "in_use": "emoji"
     }

@@ -1,47 +1,25 @@
 [
-  {
-    "id": 1,
-    "name": "Backlog",
-    "color": "#A3A3A3",
-    "sequence": 15000,
-    "group": "backlog",
-    "default": true,
-    "project_id": 1
-  },
-  {
-    "id": 2,
-    "name": "Todo",
-    "color": "#3A3A3A",
-    "sequence": 25000,
-    "group": "unstarted",
-    "default": false,
-    "project_id": 1
-  },
-  {
-    "id": 3,
-    "name": "In Progress",
-    "color": "#F59E0B",
-    "sequence": 35000,
-    "group": "started",
-    "default": false,
-    "project_id": 1
-  },
-  {
-    "id": 4,
-    "name": "Done",
-    "color": "#16A34A",
-    "sequence": 45000,
-    "group": "completed",
-    "default": false,
-    "project_id": 1
-  },
-  {
-    "id": 5,
-    "name": "Cancelled",
-    "color": "#EF4444",
-    "sequence": 55000,
-    "group": "cancelled",
-    "default": false,
-    "project_id": 1
-  }
+  { "id": 1,  "name": "Backlog",      "color": "#A3A3A3", "sequence": 15000, "group": "backlog",   "default": true,  "project_id": 1 },
+  { "id": 2,  "name": "To be started","color": "#3A3A3A", "sequence": 25000, "group": "unstarted", "default": false, "project_id": 1 },
+  { "id": 3,  "name": "In Progress",  "color": "#F59E0B", "sequence": 35000, "group": "started",   "default": false, "project_id": 1 },
+  { "id": 4,  "name": "Completed",    "color": "#16A34A", "sequence": 45000, "group": "completed", "default": false, "project_id": 1 },
+  { "id": 5,  "name": "Closed",       "color": "#EF4444", "sequence": 55000, "group": "cancelled", "default": false, "project_id": 1 },
+
+  { "id": 6,  "name": "Backlog",      "color": "#A3A3A3", "sequence": 15000, "group": "backlog",   "default": true,  "project_id": 2 },
+  { "id": 7,  "name": "To be started","color": "#3A3A3A", "sequence": 25000, "group": "unstarted", "default": false, "project_id": 2 },
+  { "id": 8,  "name": "At Risk",      "color": "#F59E0B", "sequence": 35000, "group": "started",   "default": false, "project_id": 2 },
+  { "id": 9,  "name": "Recovered",    "color": "#16A34A", "sequence": 45000, "group": "completed", "default": false, "project_id": 2 },
+  { "id": 10, "name": "Abandoned",    "color": "#EF4444", "sequence": 55000, "group": "cancelled", "default": false, "project_id": 2 },
+
+  { "id": 11, "name": "Backlog",      "color": "#A3A3A3", "sequence": 15000, "group": "backlog",   "default": true,  "project_id": 3 },
+  { "id": 12, "name": "Planned",      "color": "#3A3A3A", "sequence": 25000, "group": "unstarted", "default": false, "project_id": 3 },
+  { "id": 13, "name": "Unfinished",   "color": "#F59E0B", "sequence": 35000, "group": "started",   "default": false, "project_id": 3 },
+  { "id": 14, "name": "Done",         "color": "#16A34A", "sequence": 45000, "group": "completed", "default": false, "project_id": 3 },
+  { "id": 15, "name": "Cancelled",    "color": "#EF4444", "sequence": 55000, "group": "cancelled", "default": false, "project_id": 3 },
+
+  { "id": 16, "name": "Backlog",      "color": "#A3A3A3", "sequence": 15000, "group": "backlog",   "default": true,  "project_id": 4 },
+  { "id": 17, "name": "Open",         "color": "#3A3A3A", "sequence": 25000, "group": "unstarted", "default": false, "project_id": 4 },
+  { "id": 18, "name": "In Progress",  "color": "#F59E0B", "sequence": 35000, "group": "started",   "default": false, "project_id": 4 },
+  { "id": 19, "name": "Resolved",     "color": "#16A34A", "sequence": 45000, "group": "completed", "default": false, "project_id": 4 },
+  { "id": 20, "name": "Closed",       "color": "#EF4444", "sequence": 55000, "group": "cancelled", "default": false, "project_id": 4 }
 ]

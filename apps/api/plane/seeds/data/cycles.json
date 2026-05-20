@@ -1,18 +1,13 @@
 [
-    {
-        "id": 1,
-        "name": "Cycle 1: Getting Started with Plane",
-        "project_id": 1,
-        "sort_order": 1,
-        "timezone": "UTC",
-        "type": "CURRENT"
-    },
-    {
-        "id": 2,
-        "name": "Cycle 2: Collaboration & Customization",
-        "project_id": 1,
-        "sort_order": 2,
-        "timezone": "UTC",
-        "type": "UPCOMING"
-    }
+  { "id": 1, "name": "Q1 — Customer Programs Push",  "project_id": 1, "sort_order": 1, "timezone": "UTC", "type": "CURRENT"  },
+  { "id": 2, "name": "Q2 — Customer Programs Push",  "project_id": 1, "sort_order": 2, "timezone": "UTC", "type": "UPCOMING" },
+
+  { "id": 3, "name": "Risk Recovery Sprint",         "project_id": 2, "sort_order": 1, "timezone": "UTC", "type": "CURRENT"  },
+  { "id": 4, "name": "Risk Review (Next Cycle)",     "project_id": 2, "sort_order": 2, "timezone": "UTC", "type": "UPCOMING" },
+
+  { "id": 5, "name": "Improvement Wave 1",           "project_id": 3, "sort_order": 1, "timezone": "UTC", "type": "CURRENT"  },
+  { "id": 6, "name": "Improvement Wave 2",           "project_id": 3, "sort_order": 2, "timezone": "UTC", "type": "UPCOMING" },
+
+  { "id": 7, "name": "Template Cycle (Current)",     "project_id": 4, "sort_order": 1, "timezone": "UTC", "type": "CURRENT"  },
+  { "id": 8, "name": "Template Cycle (Next)",        "project_id": 4, "sort_order": 2, "timezone": "UTC", "type": "UPCOMING" }
 ]

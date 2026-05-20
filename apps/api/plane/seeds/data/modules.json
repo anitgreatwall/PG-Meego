@@ -1,26 +1,15 @@
 [
-    {
-        "id": 1,
-        "name": "Core Workflow (System)",
-        "project_id": 1,
-        "sort_order": 1,
-        "status": "planned",
-        "description": "Manage, visualize, and track your work items across views."
-    },
-    {
-        "id": 2,
-        "name": "Onboarding Flow (Feature)",
-        "project_id": 1,
-        "sort_order": 2,
-        "status": "backlog",
-        "description": "Everything about getting started - creating a project, inviting teammates."
-    },
-    {
-        "id": 3,
-        "name": "Workspace Setup (Area)",
-        "project_id": 1,
-        "sort_order": 3,
-        "status": "in-progress",
-        "description": "The personalization layer - settings, labels, automations."
-    }
+  { "id": 1,  "name": "Powertrain Programs",         "project_id": 1, "sort_order": 1, "status": "in-progress", "description": "Driveline / transmission / axle programs across active customers." },
+  { "id": 2,  "name": "Chassis & Suspension Programs","project_id": 1, "sort_order": 2, "status": "in-progress","description": "Chassis-related component programs." },
+  { "id": 3,  "name": "Body & Closures Programs",    "project_id": 1, "sort_order": 3, "status": "planned",     "description": "Body / closure component programs in planning phase." },
+
+  { "id": 4,  "name": "Escalated to Management",     "project_id": 2, "sort_order": 1, "status": "in-progress", "description": "At-risk programs escalated to exec review." },
+  { "id": 5,  "name": "Customer Recovery Plans",     "project_id": 2, "sort_order": 2, "status": "in-progress", "description": "Active recovery plans with customer alignment." },
+
+  { "id": 6,  "name": "Heat Treatment Improvements", "project_id": 3, "sort_order": 1, "status": "in-progress", "description": "Nitriding / carburizing process tuning and validation." },
+  { "id": 7,  "name": "Machining Cycle-Time",        "project_id": 3, "sort_order": 2, "status": "in-progress", "description": "CNC / grinding / honing cycle-time reduction initiatives." },
+  { "id": 8,  "name": "Supplier Qualification",      "project_id": 3, "sort_order": 3, "status": "planned",     "description": "Sub-contract qualification and dual-sourcing efforts." },
+
+  { "id": 9,  "name": "Story Workflow",              "project_id": 4, "sort_order": 1, "status": "planned",     "description": "Demonstrates the canonical story (需求) state machine: Backlog → Open → In Progress → Resolved." },
+  { "id": 10, "name": "Defect Workflow",             "project_id": 4, "sort_order": 2, "status": "planned",     "description": "Demonstrates the canonical issue (缺陷) state machine: Open → In Progress → Resolved → Reopened → Closed." }
 ]
